@@ -205,5 +205,5 @@ Text                       12 hrs 52 mins        ▓░░░░░░░░░�
 </p>
 
 <p align="center">
-  <img src="https://gitcard-studio.creativecode.com.co/api/badge?username=applejuice8&type=views&color=a78bfa" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=applejuice8&label=Profile+Views&color=a78bfa&style=flat" alt="Profile Views" />
 </p>
